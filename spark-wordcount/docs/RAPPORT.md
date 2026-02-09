@@ -1,7 +1,13 @@
 # Rapport TP - WordCount avec PySpark et Docker
 
-**Module** : Qualite de Donnees - EPSI M1
-**Sujet** : POC Spark WordCount (PySpark + Docker + uv)
+| | |
+|---|---|
+| **Projet** | POC WordCount - Apache Spark |
+| **Module** | EPSI - Module Qualité des Données (M1) |
+| **Version** | 1.0 |
+| **Date** | 09 février 2026 |
+| **Statut** | Validé - Tests concluants |
+| **Auteurs** | Samuel RESSIOT, Yassine ZOUITNI |
 
 ---
 
