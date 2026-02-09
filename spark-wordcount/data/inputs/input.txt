@@ -1,0 +1,12 @@
+Apache Spark est un framework de traitement de donnees distribue.
+Spark permet de traiter de grandes quantites de donnees rapidement.
+Le WordCount est un exemple classique pour apprendre Spark.
+Spark utilise le concept de RDD pour le traitement distribue.
+Les RDD sont des collections distribuees et immuables.
+PySpark est l'API Python pour Apache Spark.
+Hadoop et Spark sont souvent utilises ensemble pour le Big Data.
+Le Big Data necessite des outils comme Spark pour etre traite efficacement.
+Docker permet de containeriser les applications Spark.
+La replication et le traitement distribue sont essentiels pour le Big Data.
+Spark Spark Spark est vraiment genial pour le traitement de donnees.
+Python est un langage populaire pour le Big Data et Spark.

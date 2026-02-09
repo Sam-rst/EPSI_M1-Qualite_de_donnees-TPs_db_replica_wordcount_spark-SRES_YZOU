@@ -1,0 +1,8 @@
+[project]
+name = "spark-wordcount"
+version = "0.1.0"
+description = "POC Spark WordCount - TP Qualité de Données"
+requires-python = ">=3.10"
+dependencies = [
+    "pyspark",
+]

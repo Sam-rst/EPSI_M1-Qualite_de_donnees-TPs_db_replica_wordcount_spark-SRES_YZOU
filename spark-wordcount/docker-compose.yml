@@ -1,0 +1,5 @@
+services:
+  spark-wordcount:
+    build: .
+    volumes:
+      - ./data:/app/data
